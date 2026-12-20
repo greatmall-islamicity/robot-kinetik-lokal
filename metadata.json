@@ -1,0 +1,6 @@
+{
+  "name": "Kinetika Cloud",
+  "description": "Platform infrastruktur cloud dan dasbor analitik prediktif berbasis AI untuk manajemen armada robot logistik otonom skala besar dan skala kecil secara real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
